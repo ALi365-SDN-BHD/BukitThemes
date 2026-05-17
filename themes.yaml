@@ -1,12 +1,33 @@
+# bukit-themes/themes.yaml — 社区主题索引
 registry:
   updated: "2026-05-17T10:00:00Z"
   bukit_min_version: "2.0.0"
+
 themes:
   - name: blog-clean
     version: 1.2.0
-    description: A clean, minimal blog theme
+    description: A clean, minimal blog theme with dark mode
     author: alice
-    tags: [blog, minimal, dark-mode]
+    license: MIT
+    tags: [blog, minimal, dark-mode, responsive]
+    homepage: https://github.com/alice/bukit-theme-blog-clean
+    thumbnail: https://raw.githubusercontent.com/.../screenshot.png
     download:
-      url: https://github.com/.../blog-clean-1.2.0.tar.gz
-      sha256: abc123...
+      url: https://github.com/alice/bukit-theme-blog-clean/releases/download/v1.2.0/blog-clean-1.2.0.tar.gz
+      sha256: abc123def456...
+    requires_bukit: ">=2.0.0"
+    params:
+      - key: primary_color
+        label: Primary Color
+        type: color
+        default: "#2563eb"
+
+  - name: docs-sidebar
+    version: 0.9.0
+    description: Documentation theme with collapsible sidebar
+    author: bob
+    license: Apache-2.0
+    tags: [docs, sidebar, search]
+    download:
+      url: https://github.com/bob/bukit-theme-docs/releases/download/v0.9.0/docs-sidebar-0.9.0.tar.gz
+      sha256: def789ghi012...
